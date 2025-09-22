@@ -1,0 +1,1072 @@
+gaps_v1/segmented_dataset/Zpswc_0_5.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_5_10.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_10_15.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_15_20.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_20_25.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_25_30.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_30_35.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_35_40.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_40_45.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_45_50.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_50_55.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_55_60.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_60_65.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_65_70.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_70_75.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_75_80.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_80_85.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_85_90.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_90_95.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_95_100.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_100_105.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_105_110.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_110_115.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_115_120.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_120_125.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_125_130.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_130_135.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_135_140.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_140_145.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_145_150.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_150_155.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_155_160.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_160_165.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_165_170.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_170_175.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_175_180.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_180_185.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_185_190.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_190_195.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_195_200.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_200_205.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_205_210.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_210_215.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_215_220.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_220_225.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_225_230.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_230_235.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_235_240.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_240_245.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_245_250.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_250_255.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_255_260.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_260_265.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_265_270.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_270_275.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_275_280.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_280_285.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_285_290.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_290_295.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_295_300.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_300_305.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_305_310.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_310_315.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_315_320.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_320_325.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_325_330.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_330_335.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_335_340.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_340_345.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_345_350.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_350_355.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_355_360.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_360_365.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_365_370.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_370_375.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_375_380.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_380_385.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/Zpswc_385_390.wav|Mateusz Kowalski
+gaps_v1/segmented_dataset/rc1wc_5_10.wav|Rachel Ginebra
+gaps_v1/segmented_dataset/rc1wc_10_15.wav|Rachel Ginebra
+gaps_v1/segmented_dataset/rc1wc_15_20.wav|Rachel Ginebra
+gaps_v1/segmented_dataset/rc1wc_20_25.wav|Rachel Ginebra
+gaps_v1/segmented_dataset/rc1wc_25_30.wav|Rachel Ginebra
+gaps_v1/segmented_dataset/rc1wc_30_35.wav|Rachel Ginebra
+gaps_v1/segmented_dataset/rc1wc_35_40.wav|Rachel Ginebra
+gaps_v1/segmented_dataset/rc1wc_40_45.wav|Rachel Ginebra
+gaps_v1/segmented_dataset/rc1wc_45_50.wav|Rachel Ginebra
+gaps_v1/segmented_dataset/rc1wc_50_55.wav|Rachel Ginebra
+gaps_v1/segmented_dataset/rc1wc_55_60.wav|Rachel Ginebra
+gaps_v1/segmented_dataset/rc1wc_60_65.wav|Rachel Ginebra
+gaps_v1/segmented_dataset/rc1wc_65_70.wav|Rachel Ginebra
+gaps_v1/segmented_dataset/rc1wc_70_75.wav|Rachel Ginebra
+gaps_v1/segmented_dataset/rc1wc_75_80.wav|Rachel Ginebra
+gaps_v1/segmented_dataset/rc1wc_80_85.wav|Rachel Ginebra
+gaps_v1/segmented_dataset/rc1wc_85_90.wav|Rachel Ginebra
+gaps_v1/segmented_dataset/rc1wc_90_95.wav|Rachel Ginebra
+gaps_v1/segmented_dataset/rc1wc_95_100.wav|Rachel Ginebra
+gaps_v1/segmented_dataset/rc1wc_100_105.wav|Rachel Ginebra
+gaps_v1/segmented_dataset/rc1wc_105_110.wav|Rachel Ginebra
+gaps_v1/segmented_dataset/rc1wc_110_115.wav|Rachel Ginebra
+gaps_v1/segmented_dataset/rc1wc_115_120.wav|Rachel Ginebra
+gaps_v1/segmented_dataset/rc1wc_120_125.wav|Rachel Ginebra
+gaps_v1/segmented_dataset/rc1wc_125_130.wav|Rachel Ginebra
+gaps_v1/segmented_dataset/bV1wc_0_5.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_5_10.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_10_15.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_15_20.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_20_25.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_25_30.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_30_35.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_35_40.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_40_45.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_45_50.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_50_55.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_55_60.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_60_65.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_65_70.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_70_75.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_75_80.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_80_85.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_85_90.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_90_95.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_95_100.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_100_105.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_105_110.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_110_115.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_115_120.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_120_125.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_125_130.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_130_135.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_135_140.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_140_145.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_145_150.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_150_155.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_155_160.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_160_165.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_165_170.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_170_175.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/bV1wc_175_180.wav|Dionisio Aguado
+gaps_v1/segmented_dataset/XD1wc_0_5.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_5_10.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_10_15.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_15_20.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_20_25.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_25_30.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_30_35.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_35_40.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_40_45.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_45_50.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_50_55.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_55_60.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_60_65.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_65_70.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_70_75.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_75_80.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_80_85.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_85_90.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_90_95.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_95_100.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_100_105.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_105_110.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_110_115.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_115_120.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_120_125.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_125_130.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_130_135.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_135_140.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_140_145.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_145_150.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_150_155.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_155_160.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_160_165.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_165_170.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_170_175.wav|Seth Chiow
+gaps_v1/segmented_dataset/XD1wc_175_180.wav|Seth Chiow
+gaps_v1/segmented_dataset/1M1wc_10_15.wav|Petra Poláčková
+gaps_v1/segmented_dataset/1M1wc_15_20.wav|Petra Poláčková
+gaps_v1/segmented_dataset/1M1wc_20_25.wav|Petra Poláčková
+gaps_v1/segmented_dataset/1M1wc_25_30.wav|Petra Poláčková
+gaps_v1/segmented_dataset/1M1wc_30_35.wav|Petra Poláčková
+gaps_v1/segmented_dataset/1M1wc_35_40.wav|Petra Poláčková
+gaps_v1/segmented_dataset/1M1wc_40_45.wav|Petra Poláčková
+gaps_v1/segmented_dataset/1M1wc_45_50.wav|Petra Poláčková
+gaps_v1/segmented_dataset/1M1wc_50_55.wav|Petra Poláčková
+gaps_v1/segmented_dataset/1M1wc_55_60.wav|Petra Poláčková
+gaps_v1/segmented_dataset/1M1wc_60_65.wav|Petra Poláčková
+gaps_v1/segmented_dataset/1M1wc_65_70.wav|Petra Poláčková
+gaps_v1/segmented_dataset/1M1wc_70_75.wav|Petra Poláčková
+gaps_v1/segmented_dataset/1M1wc_75_80.wav|Petra Poláčková
+gaps_v1/segmented_dataset/1M1wc_80_85.wav|Petra Poláčková
+gaps_v1/segmented_dataset/1M1wc_85_90.wav|Petra Poláčková
+gaps_v1/segmented_dataset/1M1wc_90_95.wav|Petra Poláčková
+gaps_v1/segmented_dataset/1M1wc_95_100.wav|Petra Poláčková
+gaps_v1/segmented_dataset/1M1wc_100_105.wav|Petra Poláčková
+gaps_v1/segmented_dataset/1M1wc_105_110.wav|Petra Poláčková
+gaps_v1/segmented_dataset/pM1wc_5_10.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_10_15.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_15_20.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_20_25.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_25_30.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_30_35.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_35_40.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_40_45.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_45_50.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_50_55.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_55_60.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_60_65.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_65_70.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_70_75.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_75_80.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_80_85.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_85_90.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_90_95.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_95_100.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_100_105.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_105_110.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_110_115.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_115_120.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_120_125.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_125_130.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_130_135.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_135_140.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_140_145.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_145_150.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_150_155.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_155_160.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_160_165.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_165_170.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_170_175.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_175_180.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_180_185.wav|Edson Lopes
+gaps_v1/segmented_dataset/pM1wc_185_190.wav|Edson Lopes
+gaps_v1/segmented_dataset/5N1wc_0_5.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_5_10.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_10_15.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_15_20.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_20_25.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_25_30.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_30_35.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_35_40.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_40_45.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_45_50.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_50_55.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_55_60.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_60_65.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_65_70.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_70_75.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_75_80.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_80_85.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_85_90.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_90_95.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_95_100.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_100_105.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_105_110.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_110_115.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_115_120.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_120_125.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_125_130.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_130_135.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_135_140.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_140_145.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_145_150.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/5N1wc_150_155.wav|Aleksandar Antic
+gaps_v1/segmented_dataset/bc1wc_0_5.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_5_10.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_10_15.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_15_20.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_20_25.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_25_30.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_30_35.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_35_40.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_40_45.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_45_50.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_50_55.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_55_60.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_60_65.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_65_70.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_70_75.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_75_80.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_80_85.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_85_90.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_90_95.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_95_100.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_100_105.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_105_110.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_110_115.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_115_120.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_120_125.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_125_130.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_130_135.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_135_140.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_140_145.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_145_150.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_150_155.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_155_160.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_160_165.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_165_170.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_170_175.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_175_180.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_180_185.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_185_190.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_190_195.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_195_200.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_200_205.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_205_210.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_210_215.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_215_220.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_220_225.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_225_230.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_230_235.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_235_240.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_240_245.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_245_250.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_250_255.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_255_260.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_260_265.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_265_270.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_270_275.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_275_280.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_280_285.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_285_290.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_290_295.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_295_300.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_300_305.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_305_310.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_310_315.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_315_320.wav|Andrew Flory
+gaps_v1/segmented_dataset/bc1wc_320_325.wav|Andrew Flory
+gaps_v1/segmented_dataset/hf1wc_0_5.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_5_10.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_10_15.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_15_20.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_20_25.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_25_30.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_30_35.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_35_40.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_40_45.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_45_50.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_50_55.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_55_60.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_60_65.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_65_70.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_70_75.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_75_80.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_80_85.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_85_90.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_90_95.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_95_100.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_100_105.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_105_110.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_110_115.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_115_120.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_120_125.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_125_130.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_130_135.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_135_140.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_140_145.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_145_150.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_150_155.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_155_160.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_160_165.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_165_170.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_170_175.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_175_180.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_180_185.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_185_190.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_190_195.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_195_200.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_200_205.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_205_210.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_210_215.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_215_220.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_220_225.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_225_230.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_230_235.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_235_240.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_240_245.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/hf1wc_245_250.wav|Yoo Sik Ro
+gaps_v1/segmented_dataset/vpswc_0_5.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_5_10.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_10_15.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_15_20.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_20_25.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_25_30.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_30_35.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_35_40.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_40_45.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_45_50.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_50_55.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_55_60.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_60_65.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_65_70.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_70_75.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_75_80.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_80_85.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_85_90.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_90_95.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_95_100.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_100_105.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_105_110.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_110_115.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_115_120.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_120_125.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_125_130.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_130_135.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_135_140.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_140_145.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_145_150.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_150_155.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_155_160.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_160_165.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_165_170.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/vpswc_170_175.wav|Massimo Agostinelli
+gaps_v1/segmented_dataset/BSswc_0_5.wav|Damien Kelly
+gaps_v1/segmented_dataset/BSswc_5_10.wav|Damien Kelly
+gaps_v1/segmented_dataset/BSswc_10_15.wav|Damien Kelly
+gaps_v1/segmented_dataset/BSswc_15_20.wav|Damien Kelly
+gaps_v1/segmented_dataset/BSswc_20_25.wav|Damien Kelly
+gaps_v1/segmented_dataset/BSswc_25_30.wav|Damien Kelly
+gaps_v1/segmented_dataset/BSswc_30_35.wav|Damien Kelly
+gaps_v1/segmented_dataset/BSswc_35_40.wav|Damien Kelly
+gaps_v1/segmented_dataset/BSswc_40_45.wav|Damien Kelly
+gaps_v1/segmented_dataset/BSswc_45_50.wav|Damien Kelly
+gaps_v1/segmented_dataset/BSswc_50_55.wav|Damien Kelly
+gaps_v1/segmented_dataset/BSswc_55_60.wav|Damien Kelly
+gaps_v1/segmented_dataset/BSswc_60_65.wav|Damien Kelly
+gaps_v1/segmented_dataset/BSswc_65_70.wav|Damien Kelly
+gaps_v1/segmented_dataset/BSswc_70_75.wav|Damien Kelly
+gaps_v1/segmented_dataset/BSswc_75_80.wav|Damien Kelly
+gaps_v1/segmented_dataset/BSswc_80_85.wav|Damien Kelly
+gaps_v1/segmented_dataset/BSswc_85_90.wav|Damien Kelly
+gaps_v1/segmented_dataset/BSswc_90_95.wav|Damien Kelly
+gaps_v1/segmented_dataset/BSswc_95_100.wav|Damien Kelly
+gaps_v1/segmented_dataset/BSswc_100_105.wav|Damien Kelly
+gaps_v1/segmented_dataset/BSswc_105_110.wav|Damien Kelly
+gaps_v1/segmented_dataset/BSswc_110_115.wav|Damien Kelly
+gaps_v1/segmented_dataset/BSswc_115_120.wav|Damien Kelly
+gaps_v1/segmented_dataset/BSswc_120_125.wav|Damien Kelly
+gaps_v1/segmented_dataset/y41wc_0_5.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_5_10.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_10_15.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_15_20.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_20_25.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_25_30.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_30_35.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_35_40.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_40_45.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_45_50.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_50_55.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_55_60.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_60_65.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_65_70.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_70_75.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_75_80.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_80_85.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_85_90.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_90_95.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_95_100.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_100_105.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_105_110.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_110_115.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_115_120.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_120_125.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_125_130.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_130_135.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_135_140.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_140_145.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_145_150.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_150_155.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_155_160.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_160_165.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_165_170.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_170_175.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_175_180.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_180_185.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_185_190.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_190_195.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_195_200.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_200_205.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_205_210.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_210_215.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_215_220.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_220_225.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_225_230.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_230_235.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_235_240.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_240_245.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_245_250.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_250_255.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_255_260.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_260_265.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_265_270.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_270_275.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_275_280.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_280_285.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_285_290.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_290_295.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_295_300.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_300_305.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_305_310.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_310_315.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_315_320.wav|Bob Hooper
+gaps_v1/segmented_dataset/y41wc_320_325.wav|Bob Hooper
+gaps_v1/segmented_dataset/VD1wc_0_5.wav|Svetlana Alshanskaya
+gaps_v1/segmented_dataset/VD1wc_5_10.wav|Svetlana Alshanskaya
+gaps_v1/segmented_dataset/VD1wc_10_15.wav|Svetlana Alshanskaya
+gaps_v1/segmented_dataset/VD1wc_15_20.wav|Svetlana Alshanskaya
+gaps_v1/segmented_dataset/VD1wc_20_25.wav|Svetlana Alshanskaya
+gaps_v1/segmented_dataset/VD1wc_25_30.wav|Svetlana Alshanskaya
+gaps_v1/segmented_dataset/VD1wc_30_35.wav|Svetlana Alshanskaya
+gaps_v1/segmented_dataset/VD1wc_35_40.wav|Svetlana Alshanskaya
+gaps_v1/segmented_dataset/VD1wc_40_45.wav|Svetlana Alshanskaya
+gaps_v1/segmented_dataset/VD1wc_45_50.wav|Svetlana Alshanskaya
+gaps_v1/segmented_dataset/VD1wc_50_55.wav|Svetlana Alshanskaya
+gaps_v1/segmented_dataset/VD1wc_55_60.wav|Svetlana Alshanskaya
+gaps_v1/segmented_dataset/VD1wc_60_65.wav|Svetlana Alshanskaya
+gaps_v1/segmented_dataset/VD1wc_65_70.wav|Svetlana Alshanskaya
+gaps_v1/segmented_dataset/VD1wc_70_75.wav|Svetlana Alshanskaya
+gaps_v1/segmented_dataset/VD1wc_75_80.wav|Svetlana Alshanskaya
+gaps_v1/segmented_dataset/VD1wc_80_85.wav|Svetlana Alshanskaya
+gaps_v1/segmented_dataset/VD1wc_85_90.wav|Svetlana Alshanskaya
+gaps_v1/segmented_dataset/VD1wc_90_95.wav|Svetlana Alshanskaya
+gaps_v1/segmented_dataset/VD1wc_95_100.wav|Svetlana Alshanskaya
+gaps_v1/segmented_dataset/VD1wc_100_105.wav|Svetlana Alshanskaya
+gaps_v1/segmented_dataset/VD1wc_105_110.wav|Svetlana Alshanskaya
+gaps_v1/segmented_dataset/VD1wc_110_115.wav|Svetlana Alshanskaya
+gaps_v1/segmented_dataset/VD1wc_115_120.wav|Svetlana Alshanskaya
+gaps_v1/segmented_dataset/Lf1wc_0_5.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_5_10.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_10_15.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_15_20.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_20_25.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_25_30.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_30_35.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_35_40.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_40_45.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_45_50.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_50_55.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_55_60.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_60_65.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_65_70.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_70_75.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_75_80.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_80_85.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_85_90.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_90_95.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_95_100.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_100_105.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_105_110.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_110_115.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_115_120.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_120_125.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_125_130.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_130_135.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_135_140.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_140_145.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_145_150.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_150_155.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_155_160.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_160_165.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_165_170.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_170_175.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_175_180.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_180_185.wav|Stephanie Jones
+gaps_v1/segmented_dataset/Lf1wc_190_195.wav|Stephanie Jones
+gaps_v1/segmented_dataset/GD1wc_0_5.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_5_10.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_10_15.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_15_20.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_20_25.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_25_30.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_30_35.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_35_40.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_40_45.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_45_50.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_50_55.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_55_60.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_60_65.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_65_70.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_70_75.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_75_80.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_80_85.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_85_90.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_90_95.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_95_100.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_100_105.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_105_110.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_110_115.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_115_120.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_120_125.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_125_130.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_130_135.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_135_140.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_140_145.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_145_150.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_150_155.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_155_160.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_160_165.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_165_170.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_170_175.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_175_180.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_180_185.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_185_190.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_190_195.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_195_200.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_200_205.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_205_210.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_210_215.wav|Han Eun
+gaps_v1/segmented_dataset/GD1wc_215_220.wav|Han Eun
+gaps_v1/segmented_dataset/c41wc_0_5.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_5_10.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_10_15.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_15_20.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_20_25.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_25_30.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_30_35.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_35_40.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_40_45.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_45_50.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_50_55.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_55_60.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_60_65.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_65_70.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_70_75.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_75_80.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_80_85.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_85_90.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_90_95.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_95_100.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_100_105.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_105_110.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_110_115.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_115_120.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_120_125.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_125_130.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_130_135.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_135_140.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_140_145.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_145_150.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_150_155.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_155_160.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_160_165.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_165_170.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/c41wc_170_175.wav|Ingrid Riollot
+gaps_v1/segmented_dataset/gk1wc_0_5.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_5_10.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_10_15.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_15_20.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_20_25.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_25_30.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_30_35.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_35_40.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_40_45.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_45_50.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_50_55.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_55_60.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_60_65.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_65_70.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_70_75.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_75_80.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_80_85.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_85_90.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_90_95.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_95_100.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_100_105.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_105_110.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_110_115.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_115_120.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_120_125.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_125_130.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_130_135.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_135_140.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_140_145.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_145_150.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_150_155.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_155_160.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_160_165.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_165_170.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_170_175.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_175_180.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_180_185.wav|David Russell
+gaps_v1/segmented_dataset/gk1wc_185_190.wav|David Russell
+gaps_v1/segmented_dataset/-k1wc_10_15.wav|Jacopo Dutti
+gaps_v1/segmented_dataset/-k1wc_15_20.wav|Jacopo Dutti
+gaps_v1/segmented_dataset/-k1wc_20_25.wav|Jacopo Dutti
+gaps_v1/segmented_dataset/-k1wc_25_30.wav|Jacopo Dutti
+gaps_v1/segmented_dataset/-k1wc_30_35.wav|Jacopo Dutti
+gaps_v1/segmented_dataset/-k1wc_35_40.wav|Jacopo Dutti
+gaps_v1/segmented_dataset/-k1wc_40_45.wav|Jacopo Dutti
+gaps_v1/segmented_dataset/-k1wc_45_50.wav|Jacopo Dutti
+gaps_v1/segmented_dataset/-k1wc_50_55.wav|Jacopo Dutti
+gaps_v1/segmented_dataset/-k1wc_55_60.wav|Jacopo Dutti
+gaps_v1/segmented_dataset/-k1wc_60_65.wav|Jacopo Dutti
+gaps_v1/segmented_dataset/-k1wc_65_70.wav|Jacopo Dutti
+gaps_v1/segmented_dataset/-k1wc_70_75.wav|Jacopo Dutti
+gaps_v1/segmented_dataset/-k1wc_75_80.wav|Jacopo Dutti
+gaps_v1/segmented_dataset/-k1wc_80_85.wav|Jacopo Dutti
+gaps_v1/segmented_dataset/-k1wc_85_90.wav|Jacopo Dutti
+gaps_v1/segmented_dataset/-k1wc_90_95.wav|Jacopo Dutti
+gaps_v1/segmented_dataset/-k1wc_95_100.wav|Jacopo Dutti
+gaps_v1/segmented_dataset/-k1wc_100_105.wav|Jacopo Dutti
+gaps_v1/segmented_dataset/-k1wc_105_110.wav|Jacopo Dutti
+gaps_v1/segmented_dataset/-k1wc_110_115.wav|Jacopo Dutti
+gaps_v1/segmented_dataset/-k1wc_115_120.wav|Jacopo Dutti
+gaps_v1/segmented_dataset/-k1wc_120_125.wav|Jacopo Dutti
+gaps_v1/segmented_dataset/sy1wc_5_10.wav|Chris Saunders
+gaps_v1/segmented_dataset/sy1wc_10_15.wav|Chris Saunders
+gaps_v1/segmented_dataset/sy1wc_15_20.wav|Chris Saunders
+gaps_v1/segmented_dataset/sy1wc_20_25.wav|Chris Saunders
+gaps_v1/segmented_dataset/sy1wc_25_30.wav|Chris Saunders
+gaps_v1/segmented_dataset/sy1wc_30_35.wav|Chris Saunders
+gaps_v1/segmented_dataset/sy1wc_35_40.wav|Chris Saunders
+gaps_v1/segmented_dataset/sy1wc_40_45.wav|Chris Saunders
+gaps_v1/segmented_dataset/sy1wc_45_50.wav|Chris Saunders
+gaps_v1/segmented_dataset/sy1wc_50_55.wav|Chris Saunders
+gaps_v1/segmented_dataset/sy1wc_55_60.wav|Chris Saunders
+gaps_v1/segmented_dataset/sy1wc_60_65.wav|Chris Saunders
+gaps_v1/segmented_dataset/sy1wc_65_70.wav|Chris Saunders
+gaps_v1/segmented_dataset/sy1wc_70_75.wav|Chris Saunders
+gaps_v1/segmented_dataset/sy1wc_75_80.wav|Chris Saunders
+gaps_v1/segmented_dataset/sy1wc_80_85.wav|Chris Saunders
+gaps_v1/segmented_dataset/sy1wc_85_90.wav|Chris Saunders
+gaps_v1/segmented_dataset/sy1wc_90_95.wav|Chris Saunders
+gaps_v1/segmented_dataset/sy1wc_95_100.wav|Chris Saunders
+gaps_v1/segmented_dataset/sy1wc_100_105.wav|Chris Saunders
+gaps_v1/segmented_dataset/sy1wc_105_110.wav|Chris Saunders
+gaps_v1/segmented_dataset/sy1wc_110_115.wav|Chris Saunders
+gaps_v1/segmented_dataset/sy1wc_115_120.wav|Chris Saunders
+gaps_v1/segmented_dataset/sy1wc_120_125.wav|Chris Saunders
+gaps_v1/segmented_dataset/sy1wc_125_130.wav|Chris Saunders
+gaps_v1/segmented_dataset/441wc_0_5.wav|Maria Linnemann
+gaps_v1/segmented_dataset/441wc_5_10.wav|Maria Linnemann
+gaps_v1/segmented_dataset/441wc_10_15.wav|Maria Linnemann
+gaps_v1/segmented_dataset/441wc_15_20.wav|Maria Linnemann
+gaps_v1/segmented_dataset/441wc_20_25.wav|Maria Linnemann
+gaps_v1/segmented_dataset/441wc_25_30.wav|Maria Linnemann
+gaps_v1/segmented_dataset/441wc_30_35.wav|Maria Linnemann
+gaps_v1/segmented_dataset/441wc_35_40.wav|Maria Linnemann
+gaps_v1/segmented_dataset/441wc_40_45.wav|Maria Linnemann
+gaps_v1/segmented_dataset/441wc_45_50.wav|Maria Linnemann
+gaps_v1/segmented_dataset/441wc_50_55.wav|Maria Linnemann
+gaps_v1/segmented_dataset/441wc_55_60.wav|Maria Linnemann
+gaps_v1/segmented_dataset/441wc_60_65.wav|Maria Linnemann
+gaps_v1/segmented_dataset/441wc_65_70.wav|Maria Linnemann
+gaps_v1/segmented_dataset/441wc_70_75.wav|Maria Linnemann
+gaps_v1/segmented_dataset/441wc_75_80.wav|Maria Linnemann
+gaps_v1/segmented_dataset/441wc_80_85.wav|Maria Linnemann
+gaps_v1/segmented_dataset/441wc_85_90.wav|Maria Linnemann
+gaps_v1/segmented_dataset/441wc_90_95.wav|Maria Linnemann
+gaps_v1/segmented_dataset/441wc_95_100.wav|Maria Linnemann
+gaps_v1/segmented_dataset/441wc_100_105.wav|Maria Linnemann
+gaps_v1/segmented_dataset/441wc_105_110.wav|Maria Linnemann
+gaps_v1/segmented_dataset/441wc_110_115.wav|Maria Linnemann
+gaps_v1/segmented_dataset/441wc_115_120.wav|Maria Linnemann
+gaps_v1/segmented_dataset/441wc_120_125.wav|Maria Linnemann
+gaps_v1/segmented_dataset/W41wc_0_5.wav|Sanja Plohl
+gaps_v1/segmented_dataset/W41wc_5_10.wav|Sanja Plohl
+gaps_v1/segmented_dataset/W41wc_10_15.wav|Sanja Plohl
+gaps_v1/segmented_dataset/W41wc_15_20.wav|Sanja Plohl
+gaps_v1/segmented_dataset/W41wc_20_25.wav|Sanja Plohl
+gaps_v1/segmented_dataset/W41wc_25_30.wav|Sanja Plohl
+gaps_v1/segmented_dataset/W41wc_30_35.wav|Sanja Plohl
+gaps_v1/segmented_dataset/W41wc_35_40.wav|Sanja Plohl
+gaps_v1/segmented_dataset/W41wc_40_45.wav|Sanja Plohl
+gaps_v1/segmented_dataset/W41wc_45_50.wav|Sanja Plohl
+gaps_v1/segmented_dataset/W41wc_50_55.wav|Sanja Plohl
+gaps_v1/segmented_dataset/W41wc_55_60.wav|Sanja Plohl
+gaps_v1/segmented_dataset/W41wc_60_65.wav|Sanja Plohl
+gaps_v1/segmented_dataset/W41wc_65_70.wav|Sanja Plohl
+gaps_v1/segmented_dataset/W41wc_70_75.wav|Sanja Plohl
+gaps_v1/segmented_dataset/W41wc_75_80.wav|Sanja Plohl
+gaps_v1/segmented_dataset/W41wc_80_85.wav|Sanja Plohl
+gaps_v1/segmented_dataset/W41wc_85_90.wav|Sanja Plohl
+gaps_v1/segmented_dataset/W41wc_90_95.wav|Sanja Plohl
+gaps_v1/segmented_dataset/W41wc_95_100.wav|Sanja Plohl
+gaps_v1/segmented_dataset/W41wc_100_105.wav|Sanja Plohl
+gaps_v1/segmented_dataset/W41wc_105_110.wav|Sanja Plohl
+gaps_v1/segmented_dataset/W41wc_110_115.wav|Sanja Plohl
+gaps_v1/segmented_dataset/W41wc_115_120.wav|Sanja Plohl
+gaps_v1/segmented_dataset/W41wc_120_125.wav|Sanja Plohl
+gaps_v1/segmented_dataset/W41wc_125_130.wav|Sanja Plohl
+gaps_v1/segmented_dataset/W41wc_130_135.wav|Sanja Plohl
+gaps_v1/segmented_dataset/W41wc_135_140.wav|Sanja Plohl
+gaps_v1/segmented_dataset/W41wc_140_145.wav|Sanja Plohl
+gaps_v1/segmented_dataset/W41wc_145_150.wav|Sanja Plohl
+gaps_v1/segmented_dataset/Ny1wc_0_5.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_5_10.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_10_15.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_15_20.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_20_25.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_25_30.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_30_35.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_35_40.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_40_45.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_45_50.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_50_55.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_55_60.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_60_65.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_65_70.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_70_75.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_75_80.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_80_85.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_85_90.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_90_95.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_95_100.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_100_105.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_105_110.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_110_115.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_115_120.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_120_125.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_125_130.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_130_135.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_135_140.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_140_145.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_145_150.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_150_155.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_155_160.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_160_165.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_165_170.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_170_175.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_175_180.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_180_185.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_185_190.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_190_195.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_195_200.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_200_205.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_205_210.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_210_215.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_215_220.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_220_225.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_225_230.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_230_235.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_235_240.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_240_245.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_245_250.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_250_255.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_255_260.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_260_265.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_265_270.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_270_275.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_275_280.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_280_285.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_285_290.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_290_295.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_295_300.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_300_305.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_305_310.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_310_315.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_315_320.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_320_325.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_325_330.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_330_335.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_335_340.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_340_345.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_345_350.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_350_355.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_355_360.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_360_365.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_365_370.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_370_375.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_375_380.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_380_385.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_385_390.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_390_395.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_395_400.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_400_405.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_405_410.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/Ny1wc_410_415.wav|Edwin Jean-Baptiste-Erpenbach
+gaps_v1/segmented_dataset/3Sswc_5_10.wav|Edson Lopes
+gaps_v1/segmented_dataset/3Sswc_10_15.wav|Edson Lopes
+gaps_v1/segmented_dataset/3Sswc_15_20.wav|Edson Lopes
+gaps_v1/segmented_dataset/3Sswc_20_25.wav|Edson Lopes
+gaps_v1/segmented_dataset/3Sswc_25_30.wav|Edson Lopes
+gaps_v1/segmented_dataset/3Sswc_30_35.wav|Edson Lopes
+gaps_v1/segmented_dataset/3Sswc_35_40.wav|Edson Lopes
+gaps_v1/segmented_dataset/3Sswc_40_45.wav|Edson Lopes
+gaps_v1/segmented_dataset/3Sswc_45_50.wav|Edson Lopes
+gaps_v1/segmented_dataset/3Sswc_50_55.wav|Edson Lopes
+gaps_v1/segmented_dataset/3Sswc_55_60.wav|Edson Lopes
+gaps_v1/segmented_dataset/3Sswc_60_65.wav|Edson Lopes
+gaps_v1/segmented_dataset/3Sswc_65_70.wav|Edson Lopes
+gaps_v1/segmented_dataset/3Sswc_70_75.wav|Edson Lopes
+gaps_v1/segmented_dataset/3Sswc_75_80.wav|Edson Lopes
+gaps_v1/segmented_dataset/3Sswc_80_85.wav|Edson Lopes
+gaps_v1/segmented_dataset/3Sswc_85_90.wav|Edson Lopes
+gaps_v1/segmented_dataset/3Sswc_90_95.wav|Edson Lopes
+gaps_v1/segmented_dataset/3Sswc_95_100.wav|Edson Lopes
+gaps_v1/segmented_dataset/3Sswc_100_105.wav|Edson Lopes
+gaps_v1/segmented_dataset/3Sswc_105_110.wav|Edson Lopes
+gaps_v1/segmented_dataset/3Sswc_110_115.wav|Edson Lopes
+gaps_v1/segmented_dataset/4w1wc_0_5.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_5_10.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_10_15.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_15_20.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_20_25.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_25_30.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_30_35.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_35_40.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_40_45.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_45_50.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_50_55.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_55_60.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_60_65.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_65_70.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_70_75.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_75_80.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_80_85.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_85_90.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_90_95.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_95_100.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_100_105.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_105_110.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_110_115.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_115_120.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_120_125.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_125_130.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_130_135.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_135_140.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_140_145.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_145_150.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_150_155.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_155_160.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_160_165.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_165_170.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_170_175.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_175_180.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_180_185.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_185_190.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_190_195.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_195_200.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_200_205.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_205_210.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_210_215.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_215_220.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_220_225.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_225_230.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_230_235.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_235_240.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_240_245.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_245_250.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_250_255.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_255_260.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_260_265.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_265_270.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_270_275.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_275_280.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_280_285.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_285_290.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_290_295.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_295_300.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_300_305.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_305_310.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_310_315.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_315_320.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_320_325.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_325_330.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_330_335.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_335_340.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_340_345.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_345_350.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_350_355.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_355_360.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_360_365.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_365_370.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_370_375.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_375_380.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_380_385.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_385_390.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_390_395.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_395_400.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_400_405.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_405_410.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_410_415.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_415_420.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/4w1wc_420_425.wav|Gian Marco Ciampa
+gaps_v1/segmented_dataset/1w1wc_0_5.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_5_10.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_10_15.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_15_20.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_20_25.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_25_30.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_30_35.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_35_40.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_40_45.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_45_50.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_50_55.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_55_60.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_60_65.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_65_70.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_70_75.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_75_80.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_80_85.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_85_90.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_90_95.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_95_100.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_100_105.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_105_110.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_110_115.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_115_120.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_120_125.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_125_130.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_130_135.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_135_140.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_140_145.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_145_150.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_150_155.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_155_160.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_160_165.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_165_170.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_170_175.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_175_180.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_180_185.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_185_190.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_190_195.wav|Roland Dyens
+gaps_v1/segmented_dataset/1w1wc_195_200.wav|Roland Dyens
+gaps_v1/segmented_dataset/cw1wc_0_5.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_5_10.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_10_15.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_15_20.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_20_25.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_25_30.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_30_35.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_35_40.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_40_45.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_45_50.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_50_55.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_55_60.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_60_65.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_65_70.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_70_75.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_75_80.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_80_85.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_85_90.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_90_95.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_95_100.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_100_105.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_105_110.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_110_115.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_115_120.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_120_125.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_125_130.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_130_135.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_135_140.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_140_145.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_145_150.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_150_155.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_155_160.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_160_165.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_165_170.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_170_175.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_175_180.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_180_185.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_185_190.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_190_195.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_195_200.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_200_205.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_205_210.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_210_215.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_215_220.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_220_225.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_225_230.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_230_235.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_235_240.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_240_245.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_245_250.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_250_255.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_255_260.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_260_265.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_265_270.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_270_275.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_275_280.wav|Sanel Redzic
+gaps_v1/segmented_dataset/cw1wc_280_285.wav|Sanel Redzic

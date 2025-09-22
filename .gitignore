@@ -1,0 +1,11 @@
+__pycache__
+DUMMY
+dataset
+logs
+outputs
+hifigan/generator_v1
+gaps_v1/
+.vscode/
+.vscode-server/
+.docker/
+hifigan/cp*/
