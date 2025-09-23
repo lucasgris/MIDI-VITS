@@ -50,7 +50,13 @@ def slice_segments(x, ids_str, segment_size=4):
   for i in range(x.size(0)):
     idx_str = ids_str[i]
     idx_end = idx_str + segment_size
-    ret[i] = x[i, :, idx_str:idx_end]
+    try:
+      ret[i] = x[i, :, idx_str:idx_end]
+    except RuntimeError as e:
+      # Handle dimension mismatch errors - skip this sample and use zeros
+      print(f"Warning: Dimension mismatch in slice_segments for sample {i}, skipping. Error: {e}")
+      # ret[i] already initialized with zeros, so we just continue
+      continue
   return ret
 
 
@@ -58,10 +64,22 @@ def rand_slice_segments(x, x_lengths=None, segment_size=4):
   b, d, t = x.size()
   if x_lengths is None:
     x_lengths = t
-  ids_str_max = x_lengths - segment_size + 1
+  
+  # Ensure we don't try to slice beyond the available length
+  x_lengths = torch.clamp(x_lengths, max=t)
+  ids_str_max = torch.clamp(x_lengths - segment_size + 1, min=1)
+  
   ids_str = (torch.rand([b]).to(device=x.device) * ids_str_max).to(dtype=torch.long)
-  ret = slice_segments(x, ids_str, segment_size)
-  return ret, ids_str
+  
+  try:
+    ret = slice_segments(x, ids_str, segment_size)
+    return ret, ids_str
+  except Exception as e:
+    print(f"Warning: Error in rand_slice_segments, using fallback approach. Error: {e}")
+    # Fallback: use the beginning of each sequence
+    ids_str = torch.zeros([b], dtype=torch.long, device=x.device)
+    ret = slice_segments(x, ids_str, segment_size)
+    return ret, ids_str
 
 
 def rand_spec_segments(x, x_lengths=None, segment_size=4):

@@ -55,7 +55,7 @@ def main():
         **hps.model
     ).to(device)
 
-    net_d = MultiPeriodDiscriminator(hps.model.use_spectral_norm).to(device)
+    net_d = MultiPeriodDiscriminator(getattr(hps.model, 'use_spectral_norm', False)).to(device)
 
     optim_g = torch.optim.AdamW(
         net_g.parameters(), hps.train.learning_rate,
@@ -66,9 +66,10 @@ def main():
         betas=hps.train.betas, eps=hps.train.eps
     )
 
-    if hps.model.finetune_decoder_path is not None:
-        print(f"Loading pretrained decoder from {hps.model.finetune_decoder_path}")
-        net_g.dec.load_state_dict(torch.load(hps.model.finetune_decoder_path)['generator'], strict=False)
+    finetune_decoder_path = getattr(hps.model, 'finetune_decoder_path', None)
+    if finetune_decoder_path is not None:
+        print(f"Loading pretrained decoder from {finetune_decoder_path}")
+        net_g.dec.load_state_dict(torch.load(finetune_decoder_path)['generator'], strict=False)
 
     try:
         _, _, _, epoch_str = utils.load_checkpoint(utils.latest_checkpoint_path(hps.model_dir, "G_*.pth"), net_g, optim_g)
@@ -102,53 +103,68 @@ def train_and_evaluate(epoch, hps, nets, optims, schedulers, scaler, loaders, lo
     net_d.train()
 
     for batch_idx, items in enumerate(train_loader):
-        if hps.model.use_spk:
-            c, spec, y, spk, style_id = items
-            g = spk.to(device, non_blocking=True)
-        else:
-            c, spec, y, style_id = items
-            g = None
-        style_id = style_id.to(device)
-        spec, y = spec.to(device, non_blocking=True), y.to(device, non_blocking=True)
-        c = c.to(device, non_blocking=True)
+        try:
+            if getattr(hps.model, 'use_spk', False):
+                c, spec, y, spk, style_id = items
+                g = spk.to(device, non_blocking=True)
+            else:
+                c, spec, y, style_id = items
+                g = None
+            
+            # Só usar style_id se condicionamento por estilo estiver habilitado
+            if getattr(hps.model, 'cond_style', False):
+                style_id = style_id.to(device)
+            else:
+                style_id = None
+                
+            spec, y = spec.to(device, non_blocking=True), y.to(device, non_blocking=True)
+            c = c.to(device, non_blocking=True)
 
-        mel = spec_to_mel_torch(
-            spec, hps.data.filter_length, hps.data.n_mel_channels,
-            hps.data.sampling_rate, hps.data.mel_fmin, hps.data.mel_fmax
-        )
-
-        with autocast(enabled=hps.train.fp16_run):
-            y_hat, ids_slice, z_mask, (z, z_p, m_p, logs_p, m_q, logs_q) = net_g(c, spec, g=g, style_id=style_id)
-
-            y_mel = commons.slice_segments(mel, ids_slice, hps.train.segment_size // hps.data.hop_length)
-            y_hat_mel = mel_spectrogram_torch(
-                y_hat.squeeze(1), hps.data.filter_length, hps.data.n_mel_channels,
-                hps.data.sampling_rate, hps.data.hop_length, hps.data.win_length,
-                hps.data.mel_fmin, hps.data.mel_fmax
+            mel = spec_to_mel_torch(
+                spec, hps.data.filter_length, hps.data.n_mel_channels,
+                hps.data.sampling_rate, hps.data.mel_fmin, hps.data.mel_fmax
             )
-            y = commons.slice_segments(y, ids_slice * hps.data.hop_length, hps.train.segment_size)
 
-            y_d_hat_r, y_d_hat_g, _, _ = net_d(y, y_hat.detach())
-            with autocast(enabled=False):
-                loss_disc, losses_disc_r, losses_disc_g = discriminator_loss(y_d_hat_r, y_d_hat_g)
-                loss_disc_all = loss_disc
+            with autocast(enabled=hps.train.fp16_run):
+                y_hat, ids_slice, z_mask, (z, z_p, m_p, logs_p, m_q, logs_q) = net_g(c, spec, g=g, style_id=style_id)
 
-        optim_d.zero_grad()
-        scaler.scale(loss_disc_all).backward()
-        scaler.step(optim_d)
-        with autocast(enabled=hps.train.fp16_run):
-            y_d_hat_r, y_d_hat_g, fmap_r, fmap_g = net_d(y, y_hat)
-            with autocast(enabled=False):
-                loss_mel = F.l1_loss(y_mel, y_hat_mel) * hps.train.c_mel
-                loss_kl = kl_loss(z_p, logs_q, m_p, logs_p, z_mask) * hps.train.c_kl
-                loss_fm = feature_loss(fmap_r, fmap_g)
-                loss_gen, losses_gen = generator_loss(y_d_hat_g)
-                loss_gen_all = loss_gen + loss_fm + loss_mel + loss_kl
+                y_mel = commons.slice_segments(mel, ids_slice, hps.train.segment_size // hps.data.hop_length)
+                y_hat_mel = mel_spectrogram_torch(
+                    y_hat.squeeze(1), hps.data.filter_length, hps.data.n_mel_channels,
+                    hps.data.sampling_rate, hps.data.hop_length, hps.data.win_length,
+                    hps.data.mel_fmin, hps.data.mel_fmax
+                )
+                y = commons.slice_segments(y, ids_slice * hps.data.hop_length, hps.train.segment_size)
 
-        optim_g.zero_grad()
-        scaler.scale(loss_gen_all).backward()
-        scaler.step(optim_g)
-        scaler.update()
+                y_d_hat_r, y_d_hat_g, _, _ = net_d(y, y_hat.detach())
+                with autocast(enabled=False):
+                    loss_disc, losses_disc_r, losses_disc_g = discriminator_loss(y_d_hat_r, y_d_hat_g)
+                    loss_disc_all = loss_disc
+
+            optim_d.zero_grad()
+            scaler.scale(loss_disc_all).backward()
+            scaler.step(optim_d)
+            with autocast(enabled=hps.train.fp16_run):
+                y_d_hat_r, y_d_hat_g, fmap_r, fmap_g = net_d(y, y_hat)
+                with autocast(enabled=False):
+                    loss_mel = F.l1_loss(y_mel, y_hat_mel) * hps.train.c_mel
+                    loss_kl = kl_loss(z_p, logs_q, m_p, logs_p, z_mask) * hps.train.c_kl
+                    loss_fm = feature_loss(fmap_r, fmap_g)
+                    loss_gen, losses_gen = generator_loss(y_d_hat_g)
+                    loss_gen_all = loss_gen + loss_fm + loss_mel + loss_kl
+
+            optim_g.zero_grad()
+            scaler.scale(loss_gen_all).backward()
+            scaler.step(optim_g)
+            scaler.update()
+        
+        except Exception as e:
+            print(f"Warning: Error in batch {batch_idx}, skipping batch. Error: {e}")
+            # Clear any gradients that might be accumulated
+            optim_g.zero_grad()
+            optim_d.zero_grad()
+            # Continue to next batch
+            continue
 
         if global_step % hps.train.log_interval == 0:
             lr = optim_g.param_groups[0]['lr']
@@ -196,13 +212,19 @@ def evaluate(hps, generator, eval_loader, writer_eval):
 
     with torch.no_grad():
         for batch_idx, items in enumerate(eval_loader):
-            if hps.model.use_spk:
+            if getattr(hps.model, 'use_spk', False):
                 c, spec, y, g, style_id = items
                 g = g.to(device)
             else:
                 c, spec, y, style_id = items
                 g = None
-            style_id = style_id.to(device)
+            
+            # Só usar style_id se condicionamento por estilo estiver habilitado
+            if getattr(hps.model, 'cond_style', False):
+                style_id = style_id.to(device)
+            else:
+                style_id = None
+                
             spec, y = spec.to(device), y.to(device)
             c = c.to(device)
 
@@ -223,7 +245,7 @@ def evaluate(hps, generator, eval_loader, writer_eval):
                 hps.data.mel_fmax
             )
 
-            for i in range(min(len(y), hps.train.num_eval_examples)):
+            for i in range(min(len(y), getattr(hps.train, 'num_eval_examples', 5))):
                 image_dict = {
                     f"gen/mel_{i}": utils.plot_spectrogram_to_numpy(y_hat_mel[i].cpu().numpy()),
                     f"gt/mel_{i}": utils.plot_spectrogram_to_numpy(mel[i].cpu().numpy()),

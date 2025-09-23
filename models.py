@@ -285,9 +285,11 @@ class SynthesizerTrn(nn.Module):
         self.segment_size = segment_size
         self.gin_channels = gin_channels
         self.midi_dim = midi_dim
+        self.cond_style = cond_style
         
-        assert cond_style, "cond_style must be enabled"
-
+        # Condicionamento por estilo é opcional
+        # Para datasets com um único instrumento (como MAESTRO), pode ser desabilitado
+        
         # O número de camadas dos encoders passa a ser controlado pelo parâmetro n_layers
         self.enc_p = Encoder(midi_dim, inter_channels,
                              hidden_channels, 5, 1, n_layers,

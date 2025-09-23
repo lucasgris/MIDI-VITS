@@ -60,8 +60,19 @@ def spectrogram_torch(y, n_fft, sampling_rate, hop_size, win_size, center=False)
     if wnsize_dtype_device not in hann_window:
         hann_window[wnsize_dtype_device] = torch.hann_window(win_size).to(dtype=y.dtype, device=y.device)
 
-    y = torch.nn.functional.pad(y.unsqueeze(1), (int((n_fft-hop_size)/2), int((n_fft-hop_size)/2)), mode='reflect')
-    y = y.squeeze(1)
+    # Garantir que y seja 1D
+    if y.dim() > 1:
+        y = y.squeeze()
+    if y.dim() == 0:  # Se for escalar, adicionar dimensão
+        y = y.unsqueeze(0)
+    
+    # Calcular padding
+    pad_amount = int((n_fft-hop_size)/2)
+    
+    # Aplicar padding usando 2D tensor para suporte ao modo reflect
+    y = y.unsqueeze(0)  # [1, samples]
+    y = torch.nn.functional.pad(y, (pad_amount, pad_amount), mode='reflect')
+    y = y.squeeze(0)  # Volta para 1D
 
     spec = torch.stft(y, n_fft, hop_length=hop_size, win_length=win_size, window=hann_window[wnsize_dtype_device],
                       center=center, pad_mode='reflect', normalized=False, onesided=True, return_complex=False)
@@ -97,6 +108,12 @@ def mel_spectrogram_torch(y, n_fft, num_mels, sampling_rate, hop_size, win_size,
         mel_basis[fmax_dtype_device] = torch.from_numpy(mel).to(dtype=y.dtype, device=y.device)
     if wnsize_dtype_device not in hann_window:
         hann_window[wnsize_dtype_device] = torch.hann_window(win_size).to(dtype=y.dtype, device=y.device)
+
+    # Garantir que y seja 1D
+    if y.dim() > 1:
+        y = y.squeeze()
+    if y.dim() == 0:  # Se for escalar, adicionar dimensão
+        y = y.unsqueeze(0)
 
     y = torch.nn.functional.pad(y.unsqueeze(1), (int((n_fft-hop_size)/2), int((n_fft-hop_size)/2)), mode='reflect')
     y = y.squeeze(1)

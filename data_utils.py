@@ -5,6 +5,9 @@ import numpy as np
 import torch
 import torch.utils.data
 import pretty_midi
+# import librosa
+import torchaudio
+import torchaudio.functional as F
 
 import commons 
 from mel_processing import spectrogram_torch, spec_to_mel_torch
@@ -43,9 +46,15 @@ class MidiAudioLoader(torch.utils.data.Dataset):
             if not os.path.exists(audiopath):
                 print("Audio not found: {}".format(audiopath))
                 continue
-            if not os.path.exists(audiopath.replace(".wav", ".mid")):
-                print("MIDI not found: {}".format(audiopath.replace(".wav", ".mid")))
-                continue
+            # Tenta primeiro .mid, depois .midi
+            midi_path = audiopath.replace(".wav", ".mid")
+            if not os.path.exists(midi_path):
+                midi_path = audiopath.replace(".wav", ".midi")
+                if not os.path.exists(midi_path):
+                    print("MIDI not found: {} or {}".format(
+                        audiopath.replace(".wav", ".mid"),
+                        audiopath.replace(".wav", ".midi")))
+                    continue
             new_audiopaths.append(audiopath)
             style_ids.append(self.style_to_id.get(style, 0))
             lengths.append(os.path.getsize(audiopath) // (2 * self.hop_length))
@@ -55,9 +64,22 @@ class MidiAudioLoader(torch.utils.data.Dataset):
 
     def get_data(self, filename):
         audio, sampling_rate = load_wav_to_torch(filename)
+        
+        # Garantir que temos um tensor 1D (mono)
+        if audio.dim() > 1:
+            if audio.shape[0] == 2 or audio.shape[1] == 2:  # Estéreo
+                # Se é estéreo [2, samples] ou [samples, 2]
+                if audio.shape[0] == 2:
+                    audio = torch.mean(audio, dim=0)  # Média dos canais
+                else:
+                    audio = torch.mean(audio, dim=1)  # Média dos canais
+            else:
+                audio = audio.flatten()  # Achatar tensor multidimensional
+        
         if sampling_rate != self.sampling_rate:
-            raise ValueError("{} SR doesn't match target {} SR".format(
-                sampling_rate, self.sampling_rate))
+            # Reamostragem usando torchaudio.functional para melhor performance
+            audio = F.resample(audio, orig_freq=sampling_rate, new_freq=self.sampling_rate)
+            sampling_rate = self.sampling_rate
         audio_norm = audio / self.max_wav_value
         audio_norm = audio_norm.unsqueeze(0)
         spec_filename = filename.replace(".wav", ".spec.pt")
@@ -77,8 +99,10 @@ class MidiAudioLoader(torch.utils.data.Dataset):
         if os.path.exists(piano_roll_filename):
             piano_roll = torch.load(piano_roll_filename)
         else:
-            # Assume que o arquivo MIDI está salvo com extensão .mid
+            # Tenta primeiro .mid, depois .midi
             midi_path = filename.replace(".wav", ".mid")
+            if not os.path.exists(midi_path):
+                midi_path = filename.replace(".wav", ".midi")
             # Carrega o arquivo MIDI com pretty_midi
             midi_data = pretty_midi.PrettyMIDI(midi_path)
             # Configura o fs do piano roll para que o número de frames seja igual ao do espectrograma.
